@@ -1,0 +1,13 @@
+<header class="site-header">
+  <div>
+    <a class="brand" href="/">{{ site.title }}</a>
+    <span class="crumb">/ {{ page.title }}</span>
+  </div>
+  <nav>
+    <ul>
+      {% for item in site.data.navigation.nav_list %}
+        <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+</header>
