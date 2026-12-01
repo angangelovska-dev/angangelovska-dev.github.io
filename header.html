@@ -1,0 +1,6 @@
+<h2>{{ site.data.navigation.nav_list }}</h2>
+<ul>
+   {% for item in site.data.navigation.nav_list %}
+      <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+   {% endfor %}
+</ul>
