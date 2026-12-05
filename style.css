@@ -114,7 +114,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 /*Images*/
 
 img {
-    max-width: 100%;
+    max-width: 90%;
     height: auto;
     display: block;
 } 
