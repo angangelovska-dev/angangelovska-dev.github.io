@@ -78,9 +78,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
     display: flex;
     gap: 20px;
     padding: 20px;
-    max-width: 1200px;
+    max-width: 100%;
     margin: 0 auto;
-    box-sizing: border-box;   /* padding no longer adds to the 1200px */
+    box-sizing: border-box;   
 }
 
 .flex-item {
