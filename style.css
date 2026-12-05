@@ -114,13 +114,15 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 /*Images*/
 
 img {
-    max-width: 90%;
+    max-width: 100%;
     height: auto;
     display: block;
 } 
 
 .homePic {
-    width: 100%;
+    display: block;
+    margin: auto;
+    width: 70%;
     height: auto;
 }
 
