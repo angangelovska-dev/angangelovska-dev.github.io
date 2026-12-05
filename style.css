@@ -60,7 +60,7 @@ main { padding: 0 2rem 3rem; }
 .page {
   background: var(--panel);
   padding: 3rem 1.5rem;
-  max-width: 60rem;
+  max-width: 100%;
 }
 .page h1 { font-weight: 400; margin-top: 0; }
 
