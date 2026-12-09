@@ -126,4 +126,13 @@ img {
     height: auto;
 }
 
+/* Footer */
+
+footer {
+  text-align: center;
+  padding: 3px;
+  background-color: #555934;
+  color: white;
+}
+
 
