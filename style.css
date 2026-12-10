@@ -161,12 +161,17 @@ li p {
     border-radius: 16px;
 }
 
+ul, ol {
+    padding: 0;
+    margin: 0;
+}
+
 li {
     list-style-type: none;
     padding: 0;
     margin: 0;
     font-weight: 400;
-    font-size: clamp(1.6rem, 3.2vw, 2.4rem);
+    font-size: clamp(0.8rem, 1.6vw, 1.2rem);
     line-height: 1.2;
     margin: 0 0 1.5rem;
 }
