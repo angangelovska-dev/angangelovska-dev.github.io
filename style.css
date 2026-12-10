@@ -178,18 +178,23 @@ a {
     border-radius: 16px;
 }
 
-.hero-li p {
-    display: inline-block;
-    margin: 4px 2px;
-    padding: 10px 20px;
-    background-color: #ddd;
-    border: none;
-    color: black;
-    text-align: center;
-    text-decoration: none;
-    cursor: pointer;
-    border-radius: 16px;
+.hero-li .web {
+    background-color: #B85C5C;
 }
+
+.hero-li .frameworks {
+    background-color: #D98A8A;
+}
+
+.hero-li .analytics {
+    background-color: #D99A6C;
+}
+
+.hero-li .tools {
+    background-color: #EBBF8F;
+}
+
+
 
 
 
