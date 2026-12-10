@@ -178,20 +178,24 @@ a {
     border-radius: 16px;
 }
 
-.hero-li.web p {
+.hero-li.language p {
     background-color: #B85C5C;
 }
 
-.hero-li.frameworks p {
+.hero-li.web p {
     background-color: #D98A8A;
 }
 
-.hero-li.analytics p {
+.hero-li.frameworks p {
     background-color: #D99A6C;
 }
 
-.hero-li.tools p {
+.hero-li.analytics p {
     background-color: #EBBF8F;
+}
+
+.hero.li.tools p{
+    background-color: #EBD98A;
 }
 
 
