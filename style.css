@@ -146,7 +146,7 @@ a {
 
 /* Pill Buttons */
 
-li p {
+.hero-li li p {
 	display: inline;
     margin: 0;
     background-color: #ddd;
@@ -161,12 +161,12 @@ li p {
     border-radius: 16px;
 }
 
-ul, ol {
+.hero-ul ul, ol {
     padding: 0;
     margin: 0;
 }
 
-li {
+.hero-li li {
     list-style-type: none;
     padding: 0;
     margin: 0;
