@@ -144,61 +144,27 @@ a {
     text-decoration: none;
 }
 
-/* Pill Buttons */
+/* Skills Section */
 
-.hero-ul {
-    padding: 0;
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem 3rem;
+    max-width: 760px;
+    margin-bottom: 2.5rem;
+}
+
+.skills h3 {
+    margin: 0 0 0.4rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #4f5238;
+}
+
+.skills p {
     margin: 0;
+    font-size: 1.1rem;
+    color: #2b2b2b;
 }
-
-.hero-li {
-    list-style-type: none;
-    padding: 0;
-    margin: 0 0 0.5rem;
-    font-weight: 400;
-    font-size: clamp(0.7rem, 1.2vw, 1rem);
-    line-height: 1.2;
-}
-
-.hero-label {
-    display: inline-block;
-    width: 11rem;
-}
-
-.hero-li p {
-    display: inline-block;
-    margin: 4px 2px;
-    padding: 10px 20px;
-    background-color: #ddd;
-    border: none;
-    color: black;
-    text-align: center;
-    text-decoration: none;
-    cursor: pointer;
-    border-radius: 16px;
-}
-
-.hero-li.language p {
-    background-color: #CBA3A0;
-}
-
-.hero-li.web p {
-    background-color: #E0B8B4;
-}
-
-.hero-li.frameworks p {
-    background-color: #E0C3A8;
-}
-
-.hero-li.analytics p {
-    background-color: #EEDCC4;
-}
-
-.hero.li.tools p {
-    background-color: #EDE6C4;
-}
-
-
-
-
 
