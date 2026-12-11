@@ -37,8 +37,15 @@ main { padding: 0 2rem 3rem; }
   padding: 3rem 1.5rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
 }
-.hero-text { grid-column: 2; }
+
+.hero-text { 
+    grid-column: 2; 
+    min-width: 0;
+}
+
 .hero h1 {
   font-weight: 400;
   font-size: clamp(1.6rem, 3.2vw, 2.4rem);
@@ -122,8 +129,8 @@ img {
 
 .homePic {
     display: block;
-    margin: auto;
-    width: 70%;
+    border-radius: 8px;
+    width: 100%;
     height: auto;
 }
 
@@ -150,8 +157,11 @@ a {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 2rem 3rem;
-    max-width: 760px;
-    margin-bottom: 2.5rem;
+    margin: 2rem 0 2.5rem;
+}
+
+.skills .wide {
+    grid-column: 1 / -1;
 }
 
 .skills h3 {

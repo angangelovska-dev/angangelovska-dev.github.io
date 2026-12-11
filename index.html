@@ -3,30 +3,19 @@ layout: default
 title: Home
 ---
 <section class="hero">
-  <img src="home_pic.jpeg" class="homePic">
-  
+  <img src="home_pic.jpeg" class="homePic" alt="Angela">
+
+  <div class="hero-text">
     <h1>Hello! I'm Angela, a software developer with a background in computer science and business administration.</h1>
+
     <div class="skills">
-        <div>
-        <h3>Languages</h3>
-            <p>Java, Python, SQL, R</p>
-        </div>
-        <div>
-        <h3>Web</h3>
-            <p>HTML, CSS, WordPress</p>
-        </div>
-        <div>
-        <h3>Frameworks & Databases</h3>
-            <p>SpringBoot, PostgreSQL, Django</p>
-        </div>
-        <div>
-        <h3>Analytics</h3>
-            <p>SPSS, RStudio, Microsoft Sheets</p>
-        </div>
-        <div>
-        <h3>Tools</h3>
-            <p>Git & GitHub, Maven, Docker, Trello</p>
-       </div>
-            <a class="btn" href="{{ '/about' | relative_url }}">About Me</a>
+      <div><h3>Languages</h3><p>Java, Python, SQL, R</p></div>
+      <div><h3>Web</h3><p>HTML, CSS, WordPress</p></div>
+      <div><h3>Frameworks &amp; Databases</h3><p>SpringBoot, PostgreSQL, Django</p></div>
+      <div><h3>Analytics</h3><p>SPSS, RStudio, Microsoft Sheets</p></div>
+      <div class="wide"><h3>Tools</h3><p>Git &amp; GitHub, Maven, Docker, Trello</p></div>
+    </div>
+
+    <a class="btn" href="{{ '/about' | relative_url }}">About Me</a>
   </div>
 </section>
