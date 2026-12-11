@@ -133,6 +133,7 @@ img {
     width: 80%;
     height: auto;
     max-width: 420px;
+    justify-self: center;
 }
 
 /* Footer */
