@@ -153,6 +153,15 @@ a {
     text-decoration: none;
 }
 
+/* blog post links */
+.post-list a {
+    color: #1a1a1a;
+}
+
+.post-list a:hover {
+    text-decoration: underline;
+}
+
 /* Skills Section */
 
 .skills {
