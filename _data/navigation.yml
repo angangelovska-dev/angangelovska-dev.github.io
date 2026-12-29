@@ -1,4 +1,8 @@
 nav_list:
 - title: ABOUT
   url: /about
+- title: BLOG
+  url: /blog 
+
+
 
