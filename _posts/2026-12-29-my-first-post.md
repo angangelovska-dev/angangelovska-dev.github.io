@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title: "What to expect from AI in 2027"
 date: 2026-12-29
 ---
